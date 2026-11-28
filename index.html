@@ -1,0 +1,683 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Phạm Hanh – chuyên viên tư vấn BĐS dự án Hà Nội: Vinhomes Olympic, Vinhomes Đan Phượng, Vinhomes King Park, Masteri Cao Xà Lá. Tính khoản vay, dòng tiền cho thuê, bảng giá mới nhất.">
+<meta property="og:title" content="Phạm Hanh – BĐS dự án Hà Nội">
+<meta property="og:description" content="Tư vấn 4 dự án Vinhomes Olympic, Đan Phượng, King Park, Masteri Cao Xà Lá. Hotline/Zalo 0382 946 793.">
+<meta property="og:image" content="img/pham-hanh.jpg">
+<link rel="icon" href="img/logo-ph.png">
+<script src="js/site-config.js"></script>
+<script src="js/analytics.js"></script>
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+</head>
+<body>
+<title>Phạm Hanh BĐS Dự Án</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<style>
+/* Layout: sticky bar with project menu → split hero (copy | arched portrait) → ledger of projects measured in hectares → Green Hub feature → contact */
+:root{
+  --bg:#0A2E23;        /* rừng đêm */
+  --bg-2:#0E3A2C;      /* mặt thẻ */
+  --line:#2C5A49;      /* đường kẻ */
+  --fg:#EEF1EA;        /* chữ chính */
+  --muted:#A9BDB2;     /* chữ phụ */
+  --gold:#E9C46A;      /* vàng thương hiệu */
+  --gold-ink:#0A2E23;  /* chữ trên nền vàng */
+  --font-display:"Playfair Display",Georgia,"Times New Roman",serif;
+  --font-body:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{background:var(--bg);color:var(--fg);font:400 16px/1.65 var(--font-body);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1160px;margin-inline:auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600}
+h1,h2,h3{font-family:var(--font-display);font-weight:700;text-wrap:balance;margin:0;line-height:1.1}
+
+/* ---------- Header ---------- */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:20px;padding-block:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0}
+.brand img{width:40px;height:40px;border-radius:50%}
+.brand b{font-family:var(--font-display);font-size:19px;letter-spacing:.01em}
+.brand small{display:block;font-size:11px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;line-height:1.2}
+nav{flex:1;min-width:0;display:flex;justify-content:flex-end}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav ul::-webkit-scrollbar{display:none}
+nav a{display:block;white-space:nowrap;text-decoration:none;font-size:14px;font-weight:500;padding:8px 12px;border-radius:999px;color:var(--muted);transition:color .2s,background .2s}
+nav a:hover{color:var(--fg);background:var(--bg-2)}
+nav a .ext{color:var(--gold);font-size:11px;margin-left:3px}
+nav .cta-nav{color:var(--gold-ink);background:var(--gold);font-weight:600}
+nav .cta-nav:hover{color:var(--gold-ink);background:#F3D58A}
+@media (max-width:860px){
+  .bar{flex-wrap:wrap;gap:8px}
+  nav{flex-basis:100%;justify-content:flex-start;margin-inline:-6px}
+}
+
+/* ---------- Hero ---------- */
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(40px,7vw,88px)}
+.hero h1{font-size:clamp(46px,8vw,96px);letter-spacing:-.01em}
+.hero h1 em{display:block;font-style:italic;font-weight:500;color:var(--gold);font-size:.42em;letter-spacing:0;margin-top:10px}
+.lead{max-width:34em;color:var(--muted);font-size:17px;margin:22px 0 30px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:15px;padding:13px 22px;border-radius:999px;border:1px solid var(--gold);transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.solid{background:var(--gold);color:var(--gold-ink)}
+.btn.ghost{color:var(--gold)}
+.facts{display:flex;flex-wrap:wrap;gap:28px;margin-top:38px;padding-top:24px;border-top:1px solid var(--line)}
+.facts div{min-width:0}
+.facts b{display:block;font-family:var(--font-display);font-size:30px;color:var(--fg);font-variant-numeric:tabular-nums}
+.facts span{font-size:13px;color:var(--muted)}
+.portrait{position:relative;justify-self:center;width:min(100%,400px)}
+.portrait .frame{border-radius:50%;overflow:hidden;border:2px solid var(--gold);padding:10px;background:var(--bg-2);box-shadow:0 0 0 8px rgba(233,196,106,.08)}
+.portrait img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 20%;border-radius:50%}
+.portrait figcaption{margin-top:12px;font-size:13px;color:var(--muted);text-align:center}
+.badge{position:absolute;left:-14px;bottom:48px;background:var(--gold);color:var(--gold-ink);border-radius:14px;padding:10px 14px;font-size:13px;font-weight:600;line-height:1.3;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.badge b{display:block;font-family:var(--font-display);font-size:20px}
+@media (max-width:820px){
+  .hero{grid-template-columns:1fr}
+  .portrait{order:-1;width:min(78%,320px)}
+  .badge{left:-8px}
+}
+
+/* ---------- Projects ---------- */
+section{padding-block:clamp(56px,8vw,96px)}
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:36px}
+.sec-head h2{font-size:clamp(32px,5vw,52px)}
+.sec-head p{max-width:30em;color:var(--muted);margin:0}
+.ledger{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.proj{display:grid;grid-template-columns:200px 1fr auto;gap:28px;align-items:start;padding-block:30px;border-bottom:1px solid var(--line);scroll-margin-top:90px}
+.scale b{display:block;font-family:var(--font-display);font-size:44px;line-height:1;color:var(--gold);font-variant-numeric:tabular-nums}
+.scale span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.proj-body{min-width:0}
+.proj h3{font-size:clamp(24px,3vw,30px)}
+.loc{color:var(--muted);font-size:14px;margin:6px 0 14px}
+.proj ul.tags{list-style:none;margin:0 0 12px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.tags li{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:4px 12px;color:var(--fg)}
+.proj p{margin:0;max-width:44em;color:var(--muted)}
+.proj p strong{color:var(--fg);font-weight:600}
+.proj-cta{display:flex;flex-direction:column;align-items:flex-end;gap:10px;text-align:right}
+.price{font-size:13px;color:var(--muted)}
+.price b{display:block;font-family:var(--font-display);font-size:22px;color:var(--fg)}
+.link{color:var(--gold);font:600 14px var(--font-body);background:none;border:0;border-bottom:1px solid currentColor;padding:0 0 2px;cursor:pointer;text-decoration:none;white-space:nowrap}
+@media (max-width:820px){
+  .proj{grid-template-columns:1fr;gap:14px}
+  .proj-cta{align-items:flex-start;text-align:left}
+}
+
+/* ---------- Green Hub ---------- */
+.feature{background:var(--bg-2);border-block:1px solid var(--line)}
+.feature-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,64px);align-items:center}
+.feature img{display:block;width:100%;max-width:100%;border-radius:14px;border:1px solid var(--line)}
+.feature h2{font-size:clamp(32px,5vw,52px);margin:10px 0 16px}
+.feature p{color:var(--muted);max-width:34em;margin:0 0 26px}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:28px}
+.nums div{background:var(--bg);padding:18px 20px}
+.nums b{display:block;font-family:var(--font-display);font-size:30px;color:var(--gold);font-variant-numeric:tabular-nums}
+.nums span{font-size:13px;color:var(--muted)}
+@media (max-width:820px){.feature-grid{grid-template-columns:1fr}.feature-grid figure{order:2}}
+
+/* ---------- Why ---------- */
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
+.why h3{font-size:22px;margin-bottom:8px}
+.why p{margin:0;color:var(--muted)}
+@media (max-width:760px){.why{grid-template-columns:1fr;gap:24px}}
+
+/* ---------- Contact ---------- */
+.contact{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;border:1px solid var(--gold);border-radius:22px;padding:clamp(26px,5vw,52px)}
+.contact h2{font-size:clamp(30px,4.5vw,46px);margin-bottom:12px}
+.contact p{color:var(--muted);margin:0}
+.lines{display:flex;flex-direction:column;gap:12px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--bg-2);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.row span{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+.row b{display:block;font-size:17px;font-weight:600;user-select:all;overflow-wrap:anywhere}
+.row div{min-width:0}
+.copy{flex-shrink:0;font:600 13px var(--font-body);color:var(--gold);background:none;border:1px solid var(--gold);border-radius:999px;padding:6px 12px;cursor:pointer}
+@media (max-width:760px){.contact{grid-template-columns:1fr}}
+.news{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.news a{display:flex;flex-direction:column;gap:8px;text-decoration:none;background:var(--bg-2);border:1px solid var(--line);border-radius:16px;padding:20px;transition:border-color .2s}
+.news a:hover{border-color:var(--gold)}
+.news small{color:var(--gold);font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.news b{font-family:var(--font-display);font-size:21px;line-height:1.25}
+.news span{color:var(--muted);font-size:14px}
+@media (max-width:820px){.news{grid-template-columns:1fr}}
+footer{padding-block:36px 96px;color:var(--muted);font-size:13px}
+footer p{max-width:62em;margin:0 0 8px}
+
+/* ---------- Chatbot ---------- */
+.launcher{position:fixed;right:calc(18px + env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:20;display:flex;align-items:center;gap:10px;border:0;cursor:pointer;background:var(--gold);color:var(--gold-ink);font:600 15px var(--font-body);padding:12px 18px 12px 12px;border-radius:999px;box-shadow:0 12px 34px rgba(0,0,0,.45);transition:transform .2s}
+.launcher:hover{transform:translateY(-2px)}
+.launcher img{width:34px;height:34px;border-radius:50%}
+.launcher .dot{width:9px;height:9px;border-radius:50%;background:#2BD47D;box-shadow:0 0 0 3px rgba(43,212,125,.25)}
+.chat{position:fixed;z-index:21;right:calc(18px + env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));width:min(410px,calc(100vw - 36px));height:min(660px,calc(100vh - 36px));display:flex;flex-direction:column;background:var(--bg);border:1px solid var(--gold);border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.55)}
+.chat-head{display:flex;align-items:center;gap:10px;padding:12px 14px;background:var(--bg-2);border-bottom:1px solid var(--line)}
+.chat-head img{width:38px;height:38px;border-radius:50%}
+.chat-head div{flex:1;min-width:0;line-height:1.3}
+.chat-head b{display:block;font-size:15px}
+.chat-head small{color:var(--muted);font-size:12px}
+.icon-btn{background:none;border:1px solid var(--line);color:var(--fg);border-radius:10px;width:34px;height:34px;cursor:pointer;font-size:16px;line-height:1}
+.chat-log{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px;overscroll-behavior:contain}
+.msg{max-width:92%;padding:10px 13px;border-radius:14px;font-size:14.5px;line-height:1.55;overflow-wrap:anywhere}
+.msg.bot{background:var(--bg-2);border:1px solid var(--line);border-top-left-radius:4px;align-self:flex-start}
+.msg.me{background:var(--gold);color:var(--gold-ink);border-top-right-radius:4px;align-self:flex-end}
+.msg p{margin:0 0 6px}.msg p:last-child{margin:0}
+.msg ul{margin:4px 0 6px;padding-left:18px}
+.msg .note{font-size:12px;color:var(--muted);margin-top:6px}
+.msg.typing{color:var(--muted);font-style:italic}
+.chips{display:flex;flex-wrap:wrap;gap:6px;align-self:flex-start}
+.chip{font:500 13px var(--font-body);color:var(--gold);background:none;border:1px solid var(--gold);border-radius:999px;padding:6px 11px;cursor:pointer}
+.chip:hover{background:rgba(233,196,106,.12)}
+.card{align-self:stretch;background:var(--bg-2);border:1px solid var(--line);border-radius:14px;padding:12px}
+.card h4{margin:0 0 8px;font:600 15px var(--font-body);color:var(--gold)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.f{display:flex;flex-direction:column;gap:3px;min-width:0}
+.f.full{grid-column:1/-1}
+.f label{font-size:12px;color:var(--muted)}
+.f input,.f select{font:500 14px var(--font-body);color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:8px 9px;width:100%;min-width:0}
+.card .go{margin-top:10px;width:100%;font:600 14px var(--font-body);background:var(--gold);color:var(--gold-ink);border:0;border-radius:10px;padding:10px;cursor:pointer}
+.kv{display:grid;grid-template-columns:1fr auto;gap:4px 12px;font-size:13.5px;margin:4px 0}
+.kv span{color:var(--muted)}.kv b{text-align:right;font-variant-numeric:tabular-nums}
+.kv .hi{color:var(--gold)}
+.tbl{overflow-x:auto;margin-top:8px}
+.tbl table{border-collapse:collapse;font-size:12.5px;width:100%;font-variant-numeric:tabular-nums}
+.tbl th,.tbl td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:right;white-space:nowrap}
+.tbl th:first-child,.tbl td:first-child{text-align:left}
+.tbl th{color:var(--muted);font-weight:500}
+.acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chat-input{display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);background:var(--bg-2)}
+.chat-input input{flex:1;min-width:0;font:400 15px var(--font-body);color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.chat-input button{font:600 14px var(--font-body);background:var(--gold);color:var(--gold-ink);border:0;border-radius:12px;padding:0 16px;cursor:pointer}
+@media (max-width:520px){
+  .chat{inset:0;width:auto;height:auto;border-radius:0;border:0;padding-top:env(safe-area-inset-top,0px);padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
+  .launcher span.txt{display:none}.launcher{padding:10px}
+}
+</style>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top">
+      <img src="img/logo-ph.png" alt="Logo Phạm Hanh">
+      <span><b>Phạm Hanh</b><small>BĐS dự án Hà Nội</small></span>
+    </a>
+    <nav aria-label="Dự án đang bán">
+      <ul>
+        <li><a href="#olympic">Vinhomes Olympic</a></li>
+        <li><a href="#dan-phuong">Vinhomes Đan Phượng</a></li>
+        <li><a href="#king-park">Vinhomes King Park</a></li>
+        <li><a href="#seasons-garden">Masteri Cao Xà Lá</a></li>
+        <li><a href="tin-tuc/">Tin tức</a></li>
+        <li><a class="cta-nav" href="#lien-he">Liên hệ</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <div>
+      <div class="eyebrow">Chuyên viên tư vấn bất động sản dự án</div>
+      <h1>Phạm Hanh<em>Chọn đúng dự án, đúng căn, đúng giá.</em></h1>
+      <p class="lead">Mình đi thực tế từng dự án, đọc kỹ pháp lý và chính sách bán hàng rồi mới tư vấn. Bạn nhận được bảng giá mới nhất, phương án tài chính phù hợp và một người theo sát từ lúc giữ chỗ đến khi bàn giao.</p>
+      <div class="actions">
+        <a class="btn solid" href="#du-an">Xem dự án đang bán</a>
+        <button class="btn ghost" type="button" data-open-chat="vay" style="background:none;cursor:pointer;font-family:inherit">Tính khoản vay &amp; dòng tiền</button>
+      </div>
+      <div class="facts">
+        <div><b>4</b><span>dự án đang phân phối</span></div>
+        <div><b>Hà Nội · Bắc Ninh</b><span>khu vực tư vấn</span></div>
+        <div><b>1:1</b><span>theo sát đến bàn giao</span></div>
+      </div>
+    </div>
+    <figure class="portrait">
+      <div class="frame"><img src="img/pham-hanh.jpg?v=3" alt="Chân dung Phạm Hanh, chuyên viên tư vấn bất động sản dự án"></div>
+      <div class="badge"><b>Tư vấn 1:1</b>từ giữ chỗ đến bàn giao</div>
+      <figcaption>Phạm Hanh · Chuyên viên tư vấn BĐS dự án Hà Nội</figcaption>
+    </figure>
+  </div>
+
+  <section id="du-an">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">Dự án đang bán</div>
+          <h2>Bốn dự án, một người tư vấn</h2>
+        </div>
+        <p>Thông tin tóm tắt từng dự án. Hỏi trợ lý để tính vay ngay, hoặc nhắn mình để nhận bảng giá và quỹ căn mới nhất.</p>
+      </div>
+      <ol class="ledger">
+        <li class="proj" id="olympic">
+          <div class="scale"><b>~10.000</b><span>ha quy hoạch</span></div>
+          <div class="proj-body">
+            <h3>Vinhomes Olympic Hà Nội</h3>
+            <div class="loc">Ngọc Hồi, Thanh Trì – Thường Tín, Hà Nội · Vingroup</div>
+            <ul class="tags"><li>Căn hộ</li><li>Biệt thự</li><li>Liền kề</li><li>Shophouse</li></ul>
+            <p>Đại đô thị thể thao phía Nam Hà Nội, có <strong>quần thể thể thao khoảng 520 ha</strong>, hồ điều hòa lớn cùng trường học, bệnh viện, trung tâm thương mại nội khu.</p>
+          </div>
+          <div class="proj-cta">
+            <div class="price">Giá bán<b>Liên hệ</b></div>
+            <button class="link" type="button" data-open-chat="olympic">Hỏi trợ lý về dự án</button>
+          </div>
+        </li>
+        <li class="proj" id="seasons-garden">
+          <div class="scale"><b>8,28</b><span>ha · 10 tòa</span></div>
+          <div class="proj-body">
+            <h3>Masteri Cao Xà Lá <span style="font-weight:500;font-size:.62em;color:var(--muted)">(Lumière Hanoi Seasons Garden)</span></h3>
+            <div class="loc">233–235 Nguyễn Trãi, Thanh Xuân, Hà Nội · Masterise Homes</div>
+            <ul class="tags"><li>Studio – 4PN</li><li>Duplex</li><li>Penthouse</li></ul>
+            <p>10 tòa cao 36–46 tầng, mật độ xây dựng 28,8%, <strong>clubhouse bể bơi bốn mùa</strong>, rooftop bar, công viên và vườn nội khu.</p>
+          </div>
+          <div class="proj-cta">
+            <div class="price">Tham khảo từ<b>~4,35 tỷ</b></div>
+            <button class="link" type="button" data-open-chat="caoxala">Hỏi trợ lý về dự án</button>
+          </div>
+        </li>
+        <li class="proj" id="dan-phuong">
+          <div class="scale"><b>133,4</b><span>ha</span></div>
+          <div class="proj-body">
+            <h3>Vinhomes Đan Phượng (Wonder City)</h3>
+            <div class="loc">Tân Hội – Liên Trung, Đan Phượng, Hà Nội · Vinhomes</div>
+            <ul class="tags"><li>Biệt thự</li><li>Liền kề</li><li>Căn hộ</li></ul>
+            <p>2.250 căn thấp tầng và 6 tòa cao tầng, <strong>hồ cảnh quan hơn 51.000 m²</strong>, bể bơi Olympic, Vinschool, Vinmec, Vincom.</p>
+          </div>
+          <div class="proj-cta">
+            <div class="price">Căn hộ tham khảo từ<b>~2,9 tỷ</b></div>
+            <button class="link" type="button" data-open-chat="danphuong">Hỏi trợ lý về dự án</button>
+          </div>
+        </li>
+        <li class="proj" id="king-park">
+          <div class="scale"><b>268,8</b><span>ha</span></div>
+          <div class="proj-body">
+            <h3>Vinhomes King Park</h3>
+            <div class="loc">Bán đảo Hòa Long, ven sông Cầu, TP. Bắc Ninh · Vingroup &amp; MIK Group</div>
+            <ul class="tags"><li>Biệt thự</li><li>Liền kề</li><li>Shophouse</li></ul>
+            <p>4.222 căn thấp tầng, <strong>sân golf 18 lỗ</strong>, 57 ha cây xanh và mặt nước, Vincom, Vinschool, Vinmec trong khu.</p>
+          </div>
+          <div class="proj-cta">
+            <div class="price">Giá bán<b>Đang cập nhật</b></div>
+            <button class="link" type="button" data-open-chat="kingpark">Hỏi trợ lý về dự án</button>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head"><div><div class="eyebrow">Cách mình làm việc</div><h2>Tư vấn như cho người nhà</h2></div></div>
+      <div class="why">
+        <div><h3>Đi thực tế</h3><p>Quay và review trực tiếp tại dự án: vị trí, tiện ích, tiến độ, để bạn thấy đúng những gì sẽ mua.</p></div>
+        <div><h3>Pháp lý rõ ràng</h3><p>Giải thích hợp đồng, chính sách bán hàng và các mốc thanh toán trước khi bạn xuống tiền.</p></div>
+        <div><h3>Theo sát đến cuối</h3><p>Hỗ trợ từ lúc giữ chỗ, ký hợp đồng đến nhận bàn giao, kể cả khi bạn muốn cho thuê lại.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tin-tuc" hidden>
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="eyebrow">Tin tức</div><h2>Hạ tầng và dự án mới nhất</h2></div>
+        <p><a class="link" href="tin-tuc/">Xem tất cả bài viết →</a></p>
+      </div>
+      <div class="news" id="news-list"></div>
+    </div>
+  </section>
+
+  <section id="lien-he">
+    <div class="wrap">
+      <div class="contact">
+        <div>
+          <div class="eyebrow">Liên hệ</div>
+          <h2>Nhận bảng giá và quỹ căn mới nhất</h2>
+          <p>Gọi hoặc nhắn Zalo cho mình, cho biết dự án và tầm tài chính, mình gửi bảng giá cùng phương án phù hợp trong ngày.</p>
+        </div>
+        <div class="lines">
+          <div class="row"><div><span>Hotline / Zalo</span><b><a id="phone" href="tel:0382946793" style="text-decoration:none">0382 946 793</a></b></div><button class="copy" type="button" data-copy="phone">Sao chép</button></div>
+          <div class="row"><div><span>Gmail</span><b><a id="email" href="mailto:phamvanhanh93@gmail.com" style="text-decoration:none">phamvanhanh93@gmail.com</a></b></div><button class="copy" type="button" data-copy="email">Sao chép</button></div>
+          <div class="row"><div><span>Kênh</span><b id="channel">Bất động sản dự án - Phạm Hanh</b></div><button class="copy" type="button" data-copy="channel">Sao chép</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Trang cá nhân của chuyên viên tư vấn Phạm Hanh, không phải website chính thức của chủ đầu tư. Thông tin và giá bán tóm tắt từ các trang dự án, chỉ mang tính tham khảo và có thể thay đổi theo chính sách từng thời điểm.</p>
+    <p>© 2026 Phạm Hanh · BĐS dự án Hà Nội</p>
+  </div>
+</footer>
+
+<button class="launcher" id="launcher" type="button" aria-controls="chat" aria-expanded="false">
+  <img src="img/logo-ph.png" alt=""><span class="dot" aria-hidden="true"></span><span class="txt">Trợ lý tư vấn</span>
+</button>
+<section class="chat" id="chat" hidden aria-label="Trợ lý tư vấn Phạm Hanh" style="padding-block:0">
+  <div class="chat-head">
+    <img src="img/logo-ph.png" alt="">
+    <div><b>Trợ lý Phạm Hanh</b><small id="chat-status">Tính vay, dòng tiền, tư vấn dự án</small></div>
+    <button class="icon-btn" id="chat-reset" type="button" title="Bắt đầu lại" aria-label="Bắt đầu lại">↺</button>
+    <button class="icon-btn" id="chat-close" type="button" title="Đóng" aria-label="Đóng">✕</button>
+  </div>
+  <div class="chat-log" id="chat-log" aria-live="polite"></div>
+  <form class="chat-input" id="chat-form" autocomplete="off">
+    <input id="chat-text" type="text" placeholder="Hỏi về vay vốn, dòng tiền, dự án…" aria-label="Nhập câu hỏi">
+    <button type="submit">Gửi</button>
+  </form>
+</section>
+
+<script>
+/* ---------- Sao chép liên hệ ---------- */
+function copyText(text,btn){
+  const done=()=>{if(btn){const t=btn.textContent;btn.textContent='Đã chép';setTimeout(()=>btn.textContent=t,1600)}};
+  try{return navigator.clipboard.writeText(text).then(()=>{done();return true},()=>false)}catch(e){return Promise.resolve(false)}
+}
+document.querySelectorAll('.copy').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const el=document.getElementById(btn.dataset.copy);
+    copyText(el.textContent.trim(),btn).then(ok=>{if(!ok){const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r)}});
+  });
+});
+
+/* ---------- Dữ liệu dự án (tóm tắt từ trang dự án, giá tham khảo) ---------- */
+const HOTLINE='0382 946 793', EMAIL='phamvanhanh93@gmail.com';
+const PROJECTS={
+  olympic:{name:'Vinhomes Olympic Hà Nội',where:'Ngọc Hồi, Thanh Trì – Thường Tín, Hà Nội',dev:'Vingroup',scale:'~10.000 ha quy hoạch, quần thể thể thao ~520 ha',types:'Căn hộ, biệt thự, liền kề, shophouse',plus:'Đại đô thị thể thao phía Nam, hồ điều hòa lớn, trường học, bệnh viện, TTTM nội khu',price:null},
+  danphuong:{name:'Vinhomes Đan Phượng (Wonder City)',where:'Tân Hội – Liên Trung, Đan Phượng, Hà Nội',dev:'Vinhomes',scale:'133,4 ha; 2.250 căn thấp tầng, 6 tòa cao tầng',types:'Biệt thự, liền kề, căn hộ',plus:'Hồ cảnh quan >51.000 m², bể bơi Olympic, Vinschool, Vinmec, Vincom',price:'Căn hộ từ ~2,9 tỷ; liền kề từ ~22 tỷ; song lập từ ~35 tỷ; đơn lập từ ~50 tỷ (tham khảo)',from:2.9},
+  kingpark:{name:'Vinhomes King Park',where:'Bán đảo Hòa Long, ven sông Cầu, TP. Bắc Ninh',dev:'Vingroup & MIK Group',scale:'268,8 ha; 4.222 căn thấp tầng',types:'Biệt thự, liền kề, shophouse',plus:'Sân golf 18 lỗ, 57 ha cây xanh và mặt nước, Vincom, Vinschool, Vinmec',price:null},
+  caoxala:{name:'Masteri Cao Xà Lá (Lumière Hanoi Seasons Garden)',where:'233–235 Nguyễn Trãi, Thanh Xuân, Hà Nội',dev:'Masterise Homes',scale:'8,28 ha; 10 tòa 36–46 tầng, mật độ xây dựng 28,8%',types:'Studio đến 4PN, Duplex, Penthouse',plus:'Clubhouse bể bơi bốn mùa, rooftop bar, công viên và vườn nội khu',price:'Từ ~4,35 tỷ/căn studio, ~128–174 tr/m² (bảng giá dự kiến)',from:4.35}
+};
+
+/* ---------- Tiện ích ---------- */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/gi,'d').toLowerCase();
+const num=v=>{const n=parseFloat(String(v).replace(/\s/g,'').replace(',','.'));return isFinite(n)?n:0};
+const vnd=x=>Math.round(x).toLocaleString('vi-VN')+' đ';
+function money(x){const a=Math.abs(x),s=x<0?'−':'';
+  if(a>=1e9)return s+(a/1e9).toLocaleString('vi-VN',{maximumFractionDigits:2})+' tỷ';
+  if(a>=1e6)return s+(a/1e6).toLocaleString('vi-VN',{maximumFractionDigits:1})+' triệu';
+  return s+Math.round(a).toLocaleString('vi-VN')+' đ'}
+const pct=x=>(x).toLocaleString('vi-VN',{maximumFractionDigits:2})+'%';
+
+/* ---------- Bộ tính ---------- */
+// Khoản vay: gốc đều (dư nợ giảm dần) hoặc trả đều (niên kim); lãi ưu đãi rồi thả nổi
+function calcLoan({price,ltv,years,promoRate,promoMonths,floatRate,method}){
+  const P=price*ltv/100, n=Math.max(1,Math.round(years*12)); let bal=P, totalInt=0, first=0, maxPay=0, afterPromo=0, pay=0;
+  const yearly=[]; let yP=0,yI=0;
+  for(let k=1;k<=n;k++){
+    const r=(k<=promoMonths?promoRate:floatRate)/1200;
+    let interest=bal*r, principal;
+    if(method==='deu'){
+      if(k===1||k===promoMonths+1){const m=n-k+1;pay=r>0?bal*r/(1-Math.pow(1+r,-m)):bal/m}
+      principal=pay-interest;
+    }else principal=P/n;
+    principal=Math.min(principal,bal);
+    const p=principal+interest; bal-=principal; totalInt+=interest; yP+=principal; yI+=interest;
+    if(k===1)first=p; if(k===promoMonths+1)afterPromo=p; if(p>maxPay)maxPay=p;
+    if(k%12===0||k===n){yearly.push({y:Math.ceil(k/12),p:yP,i:yI,bal:Math.max(0,bal)});yP=0;yI=0}
+  }
+  if(!afterPromo)afterPromo=first;
+  return {P,equity:price-P,first,afterPromo,maxPay,totalInt,total:P+totalInt,income:maxPay/0.5,yearly,n};
+}
+// Dòng tiền cho thuê
+function calcCash({price,ltv,rate,years,rent,cost,vacancy}){
+  const P=price*ltv/100,n=Math.round(years*12),r=rate/1200;
+  const pay=P>0?(r>0?P*r/(1-Math.pow(1+r,-n)):P/n):0;
+  const effRent=rent*(1-vacancy/100), noi=effRent-cost, net=noi-pay, equity=price-P;
+  return {P,pay,effRent,noi,net,equity,gross:rent*12/price*100,netYield:noi*12/price*100,coc:equity>0?net*12/equity*100:0,payback:net>0?equity/(net*12):null};
+}
+
+/* ---------- Trạng thái phiếu tính ---------- */
+const sheet={loan:null,cash:null,project:''};
+
+/* ---------- Giao diện chat ---------- */
+const log=$('#chat-log'); let fid=0; let opened=false;
+function scroll(){log.scrollTop=log.scrollHeight}
+function bot(html,cls=''){const d=document.createElement('div');d.className='msg bot '+cls;d.innerHTML=html;log.append(d);scroll();return d}
+function me(text){const d=document.createElement('div');d.className='msg me';d.textContent=text;log.append(d);scroll()}
+function chips(list){const w=document.createElement('div');w.className='chips';
+  list.forEach(([label,fn])=>{const b=document.createElement('button');b.type='button';b.className='chip';b.textContent=label;b.onclick=()=>{me(label);fn()};w.append(b)});log.append(w);scroll()}
+const MENU=[['Tính khoản vay',()=>loanForm()],['Dòng tiền cho thuê',()=>cashForm()],['Phiếu tính của tôi',()=>showSheet()],['So sánh 4 dự án',()=>compare()],['Hồ sơ vay ngân hàng',()=>loanDocs()],['Liên hệ anh Hanh',()=>contact()]];
+function menu(){chips(MENU)}
+function card(html){const d=document.createElement('div');d.className='card';d.innerHTML=html;log.append(d);scroll();return d}
+function field(id,label,val,extra=''){return `<div class="f ${extra}"><label for="${id}">${label}</label><input id="${id}" inputmode="decimal" value="${val}"></div>`}
+function projectSelect(id){return `<div class="f full"><label for="${id}">Dự án</label><select id="${id}"><option value="">Khác / chưa chọn</option>${Object.entries(PROJECTS).map(([k,p])=>`<option value="${k}" ${sheet.project===k?'selected':''}>${esc(p.name)}</option>`).join('')}</select></div>`}
+
+function welcome(){
+  bot(`<p>Chào anh/chị, em là trợ lý của <b>anh Phạm Hanh</b>, tư vấn BĐS dự án Hà Nội.</p><p>Em tính giúp khoản vay, dòng tiền cho thuê, lập phiếu tính và giới thiệu 4 dự án anh Hanh đang phân phối. Anh/chị cần gì ạ?</p>`);
+  menu();
+}
+
+/* -- Form vay -- */
+function loanForm(projectKey){
+  const i=++fid, pk=projectKey||sheet.project, p=PROJECTS[pk];
+  const c=card(`<h4>Tính khoản vay mua nhà</h4><div class="grid2">
+    ${projectSelect('lp'+i)}
+    ${field('lv'+i,'Giá trị BĐS (tỷ)',p&&p.from?String(p.from).replace('.',','):'3')}
+    ${field('ll'+i,'Tỷ lệ vay (%)','70')}
+    ${field('ly'+i,'Thời hạn vay (năm)','25')}
+    <div class="f"><label for="lm${i}">Cách trả</label><select id="lm${i}"><option value="goc">Gốc đều, lãi giảm dần</option><option value="deu">Trả đều hằng tháng</option></select></div>
+    ${field('lr'+i,'Lãi ưu đãi (%/năm)','6,5')}
+    ${field('lt'+i,'Số tháng ưu đãi','24')}
+    ${field('lf'+i,'Lãi sau ưu đãi (%/năm)','10',"full")}
+  </div><button class="go" type="button">Tính ngay</button><div class="note" style="font-size:12px;color:var(--muted);margin-top:6px">Lãi suất mặc định là giả định để minh họa. Ngân hàng và chính sách hỗ trợ lãi của chủ đầu tư từng thời điểm sẽ khác.</div>`);
+  const sel=c.querySelector('#lp'+i);
+  sel.onchange=()=>{const q=PROJECTS[sel.value];if(q&&q.from)c.querySelector('#lv'+i).value=String(q.from).replace('.',',')};
+  c.querySelector('.go').onclick=()=>{
+    const inp={price:num(c.querySelector('#lv'+i).value)*1e9,ltv:Math.min(100,num(c.querySelector('#ll'+i).value)),years:num(c.querySelector('#ly'+i).value),method:c.querySelector('#lm'+i).value,promoRate:num(c.querySelector('#lr'+i).value),promoMonths:Math.round(num(c.querySelector('#lt'+i).value)),floatRate:num(c.querySelector('#lf'+i).value)};
+    if(!inp.price||!inp.years){bot('<p>Anh/chị nhập giúp em giá trị BĐS và thời hạn vay nhé.</p>');return}
+    sheet.project=sel.value; const r=calcLoan(inp); sheet.loan={inp,r}; loanResult(inp,r); track("tinh_khoan_vay",{du_an:sel.value||"khac"});
+  };
+}
+function loanResult(inp,r){
+  const rows=r.yearly.filter((y,idx)=>idx<5||idx===r.yearly.length-1||(y.y%5===0)).map(y=>`<tr><td>Năm ${y.y}</td><td>${money(y.p)}</td><td>${money(y.i)}</td><td>${money(y.bal)}</td></tr>`).join('');
+  bot(`<p><b>Kết quả khoản vay</b>${sheet.project?' · '+esc(PROJECTS[sheet.project].name):''}</p>
+  <div class="kv"><span>Giá trị BĐS</span><b>${money(inp.price)}</b><span>Vốn tự có (${pct(100-inp.ltv)})</span><b>${money(r.equity)}</b><span>Số tiền vay</span><b>${money(r.P)}</b>
+  <span>Trả tháng đầu</span><b class="hi">${money(r.first)}</b><span>Tháng đầu sau ưu đãi</span><b class="hi">${money(r.afterPromo)}</b><span>Tháng cao nhất</span><b>${money(r.maxPay)}</b>
+  <span>Tổng lãi cả kỳ</span><b>${money(r.totalInt)}</b><span>Tổng trả ngân hàng</span><b>${money(r.total)}</b>
+  <span>Thu nhập nên có (≥)</span><b>${money(r.income)}/tháng</b></div>
+  <div class="tbl"><table><thead><tr><th>Năm</th><th>Trả gốc</th><th>Trả lãi</th><th>Dư nợ</th></tr></thead><tbody>${rows}</tbody></table></div>
+  <div class="note">Thu nhập gợi ý theo nguyên tắc tiền trả nợ không quá khoảng 50% thu nhập. Số liệu chỉ để tham khảo.</div>`);
+  chips([['Tính dòng tiền cho thuê',()=>cashForm()],['Xem phiếu tính',()=>showSheet()],['Hồ sơ vay cần gì?',()=>loanDocs()],['Tính lại',()=>loanForm()]]);
+}
+
+/* -- Form dòng tiền -- */
+function cashForm(){
+  const i=++fid, L=sheet.loan&&sheet.loan.inp, p=PROJECTS[sheet.project];
+  const price=L?L.price/1e9:(p&&p.from)||3;
+  const c=card(`<h4>Dòng tiền cho thuê</h4><div class="grid2">
+    ${projectSelect('cp'+i)}
+    ${field('cv'+i,'Giá mua (tỷ)',String(+price.toFixed(2)).replace('.',','))}
+    ${field('cl'+i,'Tỷ lệ vay (%)',L?String(L.ltv):'50')}
+    ${field('cr'+i,'Lãi vay (%/năm)',L?String(L.floatRate).replace('.',','):'9')}
+    ${field('cy'+i,'Thời hạn vay (năm)',L?String(L.years):'20')}
+    ${field('ct'+i,'Tiền thuê (triệu/tháng)',price>=4?'18':'12')}
+    ${field('cc'+i,'Phí quản lý, bảo trì (triệu/tháng)','1,2')}
+    ${field('cx'+i,'Tỷ lệ trống (%)','8',"full")}
+  </div><button class="go" type="button">Tính dòng tiền</button>`);
+  const sel=c.querySelector('#cp'+i);
+  sel.onchange=()=>{const q=PROJECTS[sel.value];if(q&&q.from)c.querySelector('#cv'+i).value=String(q.from).replace('.',',')};
+  c.querySelector('.go').onclick=()=>{
+    const inp={price:num(c.querySelector('#cv'+i).value)*1e9,ltv:Math.min(100,num(c.querySelector('#cl'+i).value)),rate:num(c.querySelector('#cr'+i).value),years:Math.max(1,num(c.querySelector('#cy'+i).value)),rent:num(c.querySelector('#ct'+i).value)*1e6,cost:num(c.querySelector('#cc'+i).value)*1e6,vacancy:num(c.querySelector('#cx'+i).value)};
+    if(!inp.price||!inp.rent){bot('<p>Anh/chị nhập giúp em giá mua và tiền thuê dự kiến nhé.</p>');return}
+    sheet.project=sel.value||sheet.project; const r=calcCash(inp); sheet.cash={inp,r}; cashResult(inp,r); track("tinh_dong_tien",{du_an:sheet.project||"khac"});
+  };
+}
+function cashResult(inp,r){
+  const verdict=r.net>=0?`<p>Tiền thuê <b>đủ trả nợ và còn dư ${money(r.net)}/tháng</b>.</p>`:`<p>Tiền thuê <b>chưa đủ trả nợ</b>, mỗi tháng cần bù thêm <b>${money(-r.net)}</b>. Có thể giảm tỷ lệ vay hoặc kéo dài thời hạn.</p>`;
+  bot(`<p><b>Dòng tiền cho thuê</b></p>${verdict}
+  <div class="kv"><span>Tiền thuê thực thu</span><b>${money(r.effRent)}/th</b><span>Thu sau chi phí</span><b>${money(r.noi)}/th</b><span>Trả ngân hàng (trả đều)</span><b>${money(r.pay)}/th</b>
+  <span>Dòng tiền ròng</span><b class="hi">${money(r.net)}/th</b><span>Lợi suất thuê gộp</span><b>${pct(r.gross)}/năm</b><span>Lợi suất thuê ròng</span><b>${pct(r.netYield)}/năm</b>
+  <span>Vốn tự có bỏ ra</span><b>${money(r.equity)}</b><span>Dòng tiền / vốn tự có</span><b>${pct(r.coc)}/năm</b>${r.payback?`<span>Thu hồi vốn tự có</span><b>~${r.payback.toLocaleString('vi-VN',{maximumFractionDigits:1})} năm</b>`:''}</div>
+  <div class="note">Chưa tính tăng giá tài sản, thuế cho thuê và chi phí nội thất. Lợi suất thuê ròng ${r.netYield<inp.rate?'đang thấp hơn':'đang cao hơn'} lãi vay ${pct(inp.rate)}.</div>`);
+  chips([['Xem phiếu tính',()=>showSheet()],['Tính khoản vay chi tiết',()=>loanForm()],['Tính lại',()=>cashForm()]]);
+}
+
+/* -- Phiếu tính -- */
+function sheetText(name){
+  const L=sheet.loan,C=sheet.cash,p=PROJECTS[sheet.project],d=new Date().toLocaleDateString('vi-VN');
+  let t=`PHIẾU TÍNH TÀI CHÍNH BĐS – ${d}\n${name?'Khách hàng: '+name+'\n':''}Dự án: ${p?p.name:'(chưa chọn)'}\n`;
+  if(L){const i=L.inp,r=L.r;t+=`\n[KHOẢN VAY]\nGiá trị BĐS: ${vnd(i.price)}\nVốn tự có: ${vnd(r.equity)} (${pct(100-i.ltv)})\nSố tiền vay: ${vnd(r.P)} (${pct(i.ltv)}), ${i.years} năm, ${i.method==='deu'?'trả đều':'gốc đều, lãi giảm dần'}\nLãi: ${pct(i.promoRate)}/năm trong ${i.promoMonths} tháng, sau đó ${pct(i.floatRate)}/năm\nTrả tháng đầu: ${vnd(r.first)}\nTháng đầu sau ưu đãi: ${vnd(r.afterPromo)}\nTháng cao nhất: ${vnd(r.maxPay)}\nTổng lãi: ${vnd(r.totalInt)}\nThu nhập nên có: ≥ ${vnd(r.income)}/tháng\n`}
+  if(C){const i=C.inp,r=C.r;t+=`\n[DÒNG TIỀN CHO THUÊ]\nTiền thuê: ${vnd(i.rent)}/tháng, trống ${pct(i.vacancy)}, chi phí ${vnd(i.cost)}/tháng\nTrả ngân hàng: ${vnd(r.pay)}/tháng (vay ${pct(i.ltv)}, ${pct(i.rate)}/năm, ${i.years} năm)\nDòng tiền ròng: ${vnd(r.net)}/tháng\nLợi suất thuê gộp/ròng: ${pct(r.gross)} / ${pct(r.netYield)} mỗi năm\nDòng tiền trên vốn tự có: ${pct(r.coc)}/năm\n`}
+  t+=`\nTư vấn: Phạm Hanh – ${HOTLINE} – ${EMAIL}\nSố liệu tham khảo, lãi suất là giả định; chính sách thực tế theo ngân hàng và chủ đầu tư.`;
+  return t;
+}
+function sheetHTML(name){
+  const body=esc(sheetText(name)).replace(/^\[(.+)\]$/gm,'<h3>$1</h3>').replace(/\n/g,'<br>');
+  return `<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Phiếu tính – Phạm Hanh</title><style>body{font:15px/1.6 Arial,sans-serif;color:#0A2E23;max-width:720px;margin:32px auto;padding:0 20px}h1{font-size:22px;border-bottom:3px solid #E9C46A;padding-bottom:8px}h3{color:#0E3A2C;margin:18px 0 4px;font-size:16px}</style></head><body><h1>Phiếu tính tài chính BĐS</h1><p>${body}</p></body></html>`;
+}
+let downloads=null;
+function showSheet(){
+  if(!sheet.loan&&!sheet.cash){bot('<p>Anh/chị chưa có phép tính nào. Em tính khoản vay hoặc dòng tiền trước nhé.</p>');chips([['Tính khoản vay',()=>loanForm()],['Dòng tiền cho thuê',()=>cashForm()]]);return}
+  const i=++fid;
+  const c=card(`<h4>Phiếu tính của anh/chị</h4><div class="f full"><label for="sn${i}">Tên khách hàng (không bắt buộc)</label><input id="sn${i}" type="text" placeholder="VD: Anh Minh"></div>
+  <pre style="white-space:pre-wrap;font:13px/1.55 var(--font-body);margin:10px 0 0;color:var(--fg)" id="st${i}"></pre>
+  <div class="acts"><button class="chip" type="button" data-a="copy">Sao chép để gửi Zalo</button>${downloads?'<button class="chip" type="button" data-a="dl">Tải phiếu (.html)</button>':''}</div>`);
+  const nameEl=c.querySelector('#sn'+i), pre=c.querySelector('#st'+i);
+  const render=()=>{pre.textContent=sheetText(nameEl.value.trim())}; render(); nameEl.oninput=render;
+  c.querySelector('[data-a=copy]').onclick=e=>(track('sao_chep_phieu_tinh'),copyText)(pre.textContent,e.target).then(ok=>{if(!ok){const r=document.createRange();r.selectNodeContents(pre);const s=getSelection();s.removeAllRanges();s.addRange(r);bot('<p>Em đã bôi đen phiếu tính, anh/chị bấm sao chép để gửi nhé.</p>')}});
+  const dl=c.querySelector('[data-a=dl]');
+  if(dl)dl.onclick=async()=>{try{await downloads.save({filename:'phieu-tinh-pham-hanh-'+new Date().toISOString().slice(0,10)+'.html',data:sheetHTML(nameEl.value.trim())});bot('<p>Đã tải phiếu tính về máy.</p>')}catch(e){if(e&&e.code!=='declined')bot('<p>Chưa tải được phiếu ở đây. Anh/chị dùng nút sao chép nhé.</p>')}};
+  chips([['Gửi phiếu cho anh Hanh',()=>contact(true)],['Tính lại khoản vay',()=>loanForm()]]);
+}
+
+/* -- Thông tin dự án -- */
+function projectInfo(k){
+  const p=PROJECTS[k]; sheet.project=k;
+  bot(`<p><b>${esc(p.name)}</b></p><div class="kv"><span>Vị trí</span><b>${esc(p.where)}</b><span>Chủ đầu tư</span><b>${esc(p.dev)}</b><span>Quy mô</span><b>${esc(p.scale)}</b><span>Sản phẩm</span><b>${esc(p.types)}</b></div>
+  <p>${esc(p.plus)}.</p><p><b>Giá:</b> ${p.price?esc(p.price):'đang cập nhật, nhắn anh Hanh để nhận bảng giá mới nhất'}.</p>
+  <p>Bảng giá, mặt bằng và chính sách mới nhất: gọi/Zalo anh Hanh <b>${HOTLINE}</b>.</p>`);
+  chips([['Tính vay cho dự án này',()=>loanForm(k)],['Dòng tiền cho thuê',()=>cashForm()],['Nhận bảng giá',()=>contact()]]);
+}
+function compare(){
+  const rows=Object.entries(PROJECTS).map(([k,p])=>`<tr><td>${esc(p.name.split(' (')[0])}</td><td>${esc(p.scale.split(';')[0])}</td><td>${esc(p.types)}</td><td>${p.from?'~'+String(p.from).replace('.',',')+' tỷ':'Liên hệ'}</td></tr>`).join('');
+  bot(`<p><b>So sánh nhanh 4 dự án</b></p><div class="tbl"><table><thead><tr><th>Dự án</th><th>Quy mô</th><th>Sản phẩm</th><th>Giá từ</th></tr></thead><tbody>${rows}</tbody></table></div>
+  <ul><li><b>Ở thực, trung tâm:</b> Masteri Cao Xà Lá (Nguyễn Trãi).</li><li><b>Vốn vừa, đô thị đủ tiện ích:</b> Vinhomes Đan Phượng.</li><li><b>Thấp tầng, quỹ đất lớn:</b> King Park, Olympic.</li></ul><div class="note">Giá tham khảo, có thể đã thay đổi.</div>`);
+  chips(Object.entries(PROJECTS).map(([k,p])=>[p.name.split(' (')[0],()=>projectInfo(k)]));
+}
+function loanDocs(){
+  bot(`<p><b>Hồ sơ vay mua nhà thường gồm:</b></p><ul>
+  <li><b>Pháp lý cá nhân:</b> CCCD hai vợ chồng, giấy đăng ký kết hôn hoặc xác nhận độc thân, xác nhận cư trú.</li>
+  <li><b>Chứng minh thu nhập:</b> hợp đồng lao động, sao kê lương 3–6 tháng; kinh doanh thì giấy phép và sổ sách; cho thuê thì hợp đồng thuê.</li>
+  <li><b>Tài sản mua:</b> hợp đồng mua bán hoặc thỏa thuận đặt cọc, chứng từ đã thanh toán phần vốn tự có.</li>
+  <li><b>Phương án trả nợ:</b> ngân hàng tính dựa trên thu nhập và các khoản vay đang có (nên kiểm tra lịch sử tín dụng CIC trước).</li></ul>
+  <p>Dự án của Vinhomes và Masterise thường có ngân hàng liên kết, hỗ trợ lãi suất trong thời gian đầu. Anh Hanh sẽ gửi chính sách cụ thể theo từng đợt.</p>`);
+  chips([['Tính khoản vay',()=>loanForm()],['Liên hệ anh Hanh',()=>contact()]]);
+}
+function legal(){
+  bot(`<p><b>Khi mua căn dự án, nên kiểm tra:</b></p><ul><li>Dự án đã đủ điều kiện mở bán chưa (bảo lãnh ngân hàng, giấy phép xây dựng).</li><li>Hợp đồng mua bán: tiến độ thanh toán, ngày bàn giao, phạt chậm, diện tích thông thủy.</li><li>Thời hạn sở hữu (lâu dài hay 50 năm) và thời điểm cấp sổ.</li><li>Phí quản lý, phí bảo trì 2%, chi phí chỗ đỗ xe.</li></ul><p>Anh Hanh có thể gửi bản hợp đồng mẫu và giải thích từng điều khoản.</p>`);
+  chips([['Liên hệ anh Hanh',()=>contact()],['Về menu',()=>menu()]]);
+}
+function contact(withSheet){
+  bot(`<p>Anh/chị liên hệ trực tiếp <b>anh Phạm Hanh</b>:</p><div class="kv"><span>Hotline / Zalo</span><b>${HOTLINE}</b><span>Gmail</span><b>${EMAIL}</b></div>
+  <p>${withSheet?'Sao chép phiếu tính rồi gửi qua Zalo số trên, anh Hanh sẽ xem và gọi lại tư vấn.':'Nhắn Zalo tên dự án và tầm tài chính, anh Hanh gửi bảng giá cùng phương án phù hợp trong ngày.'}</p>`);
+  const w=document.createElement('div');w.className='chips';
+  const b=document.createElement('button');b.type='button';b.className='chip';b.textContent='Sao chép số điện thoại';b.onclick=()=>copyText('0382946793',b);w.append(b);
+  if(withSheet&&(sheet.loan||sheet.cash)){const b2=document.createElement('button');b2.type='button';b2.className='chip';b2.textContent='Sao chép phiếu tính';b2.onclick=()=>copyText(sheetText(''),b2);w.append(b2)}
+  log.append(w);scroll();
+}
+
+/* ---------- Trợ lý AI (khi người xem cho phép dùng Claude) ---------- */
+let sample=null, aiOff=false, turns=[], busy=false;
+const RULES=()=>`Bạn là trợ lý chăm sóc khách hàng trên website của anh Phạm Hanh, chuyên viên tư vấn BĐS dự án Hà Nội (không phải chủ đầu tư). Trả lời bằng tiếng Việt, xưng "em", gọi khách là "anh/chị", ngắn gọn (tối đa khoảng 120 từ), dùng gạch đầu dòng khi liệt kê.
+Phạm vi: tư vấn mua BĐS, dòng tiền cho thuê, vay ngân hàng, pháp lý cơ bản, so sánh 4 dự án dưới đây. Chỉ dùng dữ liệu được cung cấp; không bịa giá, chính sách, lãi suất cụ thể của ngân hàng. Không cam kết lợi nhuận hay tăng giá; không khuyên đầu tư chứng khoán/crypto. Câu ngoài phạm vi thì lịch sự từ chối và đưa về BĐS.
+Khi khách cần con số, mời dùng công cụ trên trang bằng cách chèn đúng một trong các mã: [[VAY]] (tính khoản vay), [[DONGTIEN]] (dòng tiền cho thuê), [[PHIEU]] (phiếu tính), [[LIENHE]] (liên hệ). Khi khách muốn bảng giá, giữ chỗ hay xem nhà mẫu, mời liên hệ anh Hanh: ${HOTLINE} (Zalo), ${EMAIL}.
+Dữ liệu dự án (giá tham khảo, có thể đã thay đổi):
+${Object.values(PROJECTS).map(p=>`- ${p.name}: ${p.where}; CĐT ${p.dev}; ${p.scale}; ${p.types}; ${p.plus}; giá: ${p.price||'chưa công bố, liên hệ'}`).join('\n')}
+${sheet.loan?`Phép tính vay khách vừa làm: vay ${vnd(sheet.loan.r.P)}, trả tháng đầu ${vnd(sheet.loan.r.first)}, tháng cao nhất ${vnd(sheet.loan.r.maxPay)}, thu nhập nên có ${vnd(sheet.loan.r.income)}.`:''}
+${sheet.cash?`Phép tính dòng tiền khách vừa làm: dòng tiền ròng ${vnd(sheet.cash.r.net)}/tháng, lợi suất thuê ròng ${pct(sheet.cash.r.netYield)}/năm.`:''}`;
+function renderAI(el,text){
+  const tokens={VAY:['Mở công cụ tính vay',()=>loanForm()],DONGTIEN:['Tính dòng tiền',()=>cashForm()],PHIEU:['Xem phiếu tính',()=>showSheet()],LIENHE:['Liên hệ anh Hanh',()=>contact()]};
+  const found=[...new Set([...text.matchAll(/\[\[(VAY|DONGTIEN|PHIEU|LIENHE)\]\]/g)].map(m=>m[1]))];
+  const clean=text.replace(/\[\[(VAY|DONGTIEN|PHIEU|LIENHE)\]\]/g,'').trim();
+  const html=esc(clean).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').split(/\n{2,}/).map(par=>{
+    const lines=par.split('\n');
+    if(lines.every(l=>/^\s*[-•*]\s+/.test(l)))return '<ul>'+lines.map(l=>'<li>'+l.replace(/^\s*[-•*]\s+/,'')+'</li>').join('')+'</ul>';
+    return '<p>'+lines.join('<br>')+'</p>'}).join('');
+  el.innerHTML=html||'<p>…</p>';
+  return found.map(k=>tokens[k]);
+}
+async function askAI(q){
+  const el=bot('Em đang soạn câu trả lời…','typing'); busy=true;
+  turns.push({role:'user',content:q}); if(turns.length>10)turns=turns.slice(-10);
+  try{
+    const {text}=await sample([{role:'user',content:RULES()},...turns],{cache:false,modelTier:'quick',onText:({text})=>{el.classList.remove('typing');renderAI(el,text);scroll()}});
+    el.classList.remove('typing'); const acts=renderAI(el,text); turns.push({role:'assistant',content:text});
+    if(acts.length)chips(acts);
+  }catch(e){
+    turns.pop(); el.classList.remove('typing');
+    if(['not_granted','sampling_disabled','not_declared','capability_disabled','capability_removed'].includes(e&&e.code)){aiOff=true;el.innerHTML='<p>Trợ lý trả lời tự do chưa bật ở đây. Anh/chị chọn mục bên dưới, hoặc gọi anh Hanh để được tư vấn trực tiếp.</p>';menu()}
+    else if(e&&e.code==='rate_limited'){el.innerHTML='<p>Hệ thống đang bận, anh/chị thử lại sau ít phút hoặc gọi '+HOTLINE+' nhé.</p>'}
+    else {el.innerHTML=(e&&e.text?'<p>'+esc(e.text)+'</p>':'')+'<p>Câu trả lời bị gián đoạn. Anh/chị gửi lại câu hỏi giúp em nhé.</p>'}
+  }finally{busy=false;scroll()}
+}
+
+/* ---------- Hiểu câu hỏi ---------- */
+function route(q){
+  const s=norm(q);
+  if(/olympic|ngoc hoi|thanh tri|thuong tin/.test(s))return projectInfo('olympic');
+  if(/dan phuong|wonder/.test(s))return projectInfo('danphuong');
+  if(/king ?park|bac ninh|hoa long/.test(s))return projectInfo('kingpark');
+  if(/cao xa la|masteri|lumiere|seasons|nguyen trai|masterise/.test(s))return projectInfo('caoxala');
+  if(/phieu/.test(s))return showSheet();
+  if(/(ho so|giay to|thu tuc|dieu kien).*(vay|ngan hang)|(vay|ngan hang).*(ho so|giay to|thu tuc|dieu kien)/.test(s))return loanDocs();
+  if(/dong tien|cho thue|loi suat thue|hoan von|sinh loi/.test(s))return cashForm();
+  if(/vay|lai suat|tra gop|ngan hang|tra hang thang/.test(s))return loanForm();
+  if(/so sanh|du an nao|nen mua|chon du an/.test(s))return compare();
+  if(/phap ly|so do|so hong|hop dong|so huu/.test(s))return legal();
+  if(/lien he|sdt|so dien thoai|zalo|goi|hotline|gap/.test(s))return contact();
+  if(sample&&!aiOff)return askAI(q);
+  bot(`<p>Em chưa hiểu rõ câu hỏi. Anh/chị chọn một mục bên dưới, hoặc gọi/Zalo anh Hanh <b>${HOTLINE}</b> để được tư vấn trực tiếp.</p>`); menu();
+}
+
+/* ---------- Mở / đóng ---------- */
+const chatEl=$('#chat'), launcher=$('#launcher');
+function openChat(intent){
+  track("mo_chatbot",{nguon:intent||"nut"});
+  chatEl.hidden=false; launcher.hidden=true; launcher.setAttribute('aria-expanded','true');
+  if(!opened){opened=true;welcome()}
+  if(intent==='vay'){me('Tính khoản vay');loanForm()}
+  else if(PROJECTS[intent]){me(PROJECTS[intent].name);projectInfo(intent)}
+  setTimeout(()=>$('#chat-text').focus({preventScroll:true}),50);
+}
+function closeChat(){chatEl.hidden=true;launcher.hidden=false;launcher.setAttribute('aria-expanded','false');launcher.focus()}
+launcher.onclick=()=>openChat();
+$('#chat-close').onclick=closeChat;
+$('#chat-reset').onclick=()=>{log.innerHTML='';turns=[];welcome()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!chatEl.hidden)closeChat()});
+document.querySelectorAll('[data-open-chat]').forEach(b=>b.onclick=()=>openChat(b.dataset.openChat));
+$('#chat-form').addEventListener('submit',e=>{e.preventDefault();const t=$('#chat-text');const q=t.value.trim();if(!q||busy)return;t.value='';me(q);route(q)});
+
+/* ---------- Tin tức mới nhất (đọc tin-tuc/bai-viet.json) ---------- */
+(async()=>{
+  try{
+    const res=await fetch('tin-tuc/bai-viet.json',{cache:'no-store'}); if(!res.ok)return;
+    const list=(await res.json()).sort((a,b)=>String(b.ngay).localeCompare(String(a.ngay))).slice(0,3);
+    if(!list.length)return;
+    const box=document.getElementById('news-list');
+    list.forEach(p=>{const a=document.createElement('a');a.href='tin-tuc/'+encodeURIComponent(p.slug)+'.html';
+      const s=document.createElement('small');s.textContent=(p.chuyen_muc||'Tin tức')+' · '+new Date(p.ngay).toLocaleDateString('vi-VN');
+      const b=document.createElement('b');b.textContent=p.tieu_de;const sp=document.createElement('span');sp.textContent=p.tom_tat||'';
+      a.append(s,b,sp);box.append(a)});
+    document.getElementById('tin-tuc').hidden=false;
+  }catch(e){}
+})();
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',()=>track('sao_chep_lien_he',{muc:b.dataset.copy})));
+
+/* ---------- Bật năng lực khi trang chạy trong trình xem Claude ---------- */
+(async()=>{
+  if(!window.claude||!window.claude.use)return;
+  try{sample=await window.claude.use('sample');if(sample)$('#chat-status').textContent='Trả lời tự do · tính vay, dòng tiền'}catch(e){}
+  try{downloads=await window.claude.use('downloads')}catch(e){}
+})();
+</script>
+</body>
+</html>

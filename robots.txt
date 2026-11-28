@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phamvanhanh93-dot.github.io/phamhanh-bds/sitemap.xml

@@ -1,0 +1,51 @@
+/* Giao diện chung cho mục Tin tức — cùng bộ màu xanh lục + vàng gold của trang chủ */
+:root{
+  --bg:#0A2E23;--bg-2:#0E3A2C;--line:#2C5A49;--fg:#EEF1EA;--muted:#A9BDB2;--gold:#E9C46A;--gold-ink:#0A2E23;
+  --font-display:"Playfair Display",Georgia,"Times New Roman",serif;
+  --font-body:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.75 var(--font-body);-webkit-font-smoothing:antialiased}
+a{color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:760px;margin-inline:auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.wide{max-width:1160px}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--fg)}
+.brand img{width:38px;height:38px;border-radius:50%}
+.brand b{font-family:var(--font-display);font-size:18px}
+.bar nav{display:flex;gap:14px;font-size:14px;font-weight:500}
+.bar nav a{text-decoration:none;color:var(--muted)}
+.bar nav a.cta{color:var(--gold-ink);background:var(--gold);border-radius:999px;padding:6px 14px;font-weight:600}
+h1,h2,h3{font-family:var(--font-display);line-height:1.2;text-wrap:balance}
+.kicker{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600}
+article{padding-block:44px 24px}
+article h1{font-size:clamp(32px,5.5vw,48px);margin:10px 0 12px}
+.meta{color:var(--muted);font-size:14px;margin-bottom:28px}
+.sapo{font-size:19px;color:var(--fg);border-left:3px solid var(--gold);padding-left:16px;margin:0 0 28px}
+article h2{font-size:28px;margin:36px 0 10px}
+article h3{font-size:21px;margin:26px 0 8px}
+article p,article li{color:#DCE5DF}
+article ul,article ol{padding-left:22px}
+article table{border-collapse:collapse;width:100%;font-size:15px;margin:16px 0}
+.tbl{overflow-x:auto}
+article th,article td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left}
+article th{color:var(--muted);font-weight:500}
+.nguon{font-size:14px;color:var(--muted);border-top:1px solid var(--line);margin-top:36px;padding-top:16px}
+.nguon a{color:var(--muted)}
+.cta-box{background:var(--bg-2);border:1px solid var(--gold);border-radius:18px;padding:24px;margin:36px 0}
+.cta-box h3{margin:0 0 6px;font-size:22px}
+.cta-box p{margin:0 0 14px;color:var(--muted)}
+.btn{display:inline-block;background:var(--gold);color:var(--gold-ink);font-weight:600;text-decoration:none;border-radius:999px;padding:11px 20px;margin:4px 8px 4px 0}
+.btn.ghost{background:none;color:var(--gold);border:1px solid var(--gold)}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px;padding-block:20px 60px}
+.list a{display:flex;flex-direction:column;gap:8px;text-decoration:none;background:var(--bg-2);border:1px solid var(--line);border-radius:16px;padding:22px;color:var(--fg)}
+.list a:hover{border-color:var(--gold)}
+.list small{color:var(--gold);font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.list b{font-family:var(--font-display);font-size:22px;line-height:1.25}
+.list span{color:var(--muted);font-size:15px}
+.empty{color:var(--muted);padding-block:30px 80px}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:13px;padding-block:24px 40px}
+@media (max-width:560px){.bar nav a:not(.cta){display:none}}
